@@ -7,7 +7,7 @@ Online booking for small salons and studios: clients pick a service, a specialis
 Requires Node.js 24 (see `.nvmrc`). Nothing else: the database is a local SQLite file.
 
 ```bash
-npm install
+npm ci
 npm run dev     # http://localhost:3000 — creates and seeds the database on first run
 npm test        # the same checks CI runs on your pull request
 ```
